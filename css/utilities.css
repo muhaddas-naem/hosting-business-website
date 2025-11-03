@@ -1,0 +1,63 @@
+:root {
+    /* Hostxio Brand Colors */
+    --primary-color: #00A0E0;
+    --primary-dark: #0080B0;
+    --primary-light: #33B4E6;
+    --secondary-color: #f59e0b;
+    --accent-color: #10b981;
+    
+    /* Neutral Colors */
+    --text-dark: #1f2937;
+    --text-light: #6b7280;
+    --bg-light: #f8fafc;
+    --bg-white: #ffffff;
+    --border-color: #e5e7eb;
+    --shadow: 0 10px 25px rgba(0, 160, 224, 0.15);
+    
+    /* Typography - Poppins */
+    --font-main: 'Poppins', sans-serif;
+}
+
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--bg-white);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Utility Classes */
+.text-primary { color: var(--primary-color); }
+.bg-primary { background-color: var(--primary-color); }
+.btn { 
+    display: inline-block; 
+    padding: 12px 30px; 
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    text-decoration: none; 
+    font-weight: 600; 
+    transition: all 0.3s ease; 
+}
+.btn-primary { 
+    background: var(--primary-color); 
+    color: white; 
+}
+.btn-primary:hover { 
+    background: var(--primary-dark); 
+    transform: translateY(-2px); 
+}
+
+.text-center { text-align: center; }

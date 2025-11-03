@@ -1,0 +1,182 @@
+/* css/style.css */
+@import url('utilities.css');
+
+/* Floating MLB Style Navigation - Fixed Size */
+.navbar {
+    background: var(--bg-white);
+    box-shadow: var(--shadow);
+    position: fixed;
+    width: 1200px;
+    max-width: 95%;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    padding: 1rem 0;
+    border-radius: 15px;
+    border: 1px solid rgba(0, 160, 224, 0.1);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 1rem;
+    padding: 0 25px;
+}
+
+/* Logo Image Style */
+.logo-img {
+    height: 45px;
+    width: auto;
+    display: flex;
+    align-items: center;
+}
+
+/* Main Navigation Menu - Bigger Text & More Gap */
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem; /* Gap boro korlam */
+    align-items: center;
+    margin: 0 auto;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 500;
+    font-size: 1rem; /* Text boro korlam */
+    transition: all 0.3s ease;
+    padding: 0.5rem 0;
+    position: relative;
+    white-space: nowrap;
+}
+
+.nav-link:hover {
+    color: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+.nav-link:hover::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: var(--primary-color);
+    border-radius: 2px;
+}
+
+/* Desktop Client Area Button - Better Gap */
+.desktop-only {
+    display: block;
+}
+
+.mobile-only {
+    display: none !important;
+}
+
+.btn-client {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    color: white;
+    padding: 12px 25px; /* Padding boro korlam */
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem; /* Text boro korlam */
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Icon & text er gap boro korlam */
+    box-shadow: 0 4px 15px rgba(0, 160, 224, 0.3);
+    white-space: nowrap;
+}
+
+.btn-client:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 160, 224, 0.4);
+}
+
+.btn-client i {
+    font-size: 0.9rem;
+}
+
+/* Mobile Client Area Button */
+.btn-client-small {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    color: white;
+    padding: 10px;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0, 160, 224, 0.3);
+    width: 40px;
+    height: 40px;
+    font-size: 0.9rem;
+}
+
+.btn-client-small i {
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Hamburger Menu - New Design (No Round) */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    padding: 8px 6px;
+    background: transparent; /* Background remove */
+    border-radius: 0; /* Round remove */
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.hamburger:hover {
+    background: var(--bg-light); /* Light background on hover */
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background: var(--text-dark);
+    margin: 4px 0; /* Gap boro korlam */
+    transition: 0.3s;
+    border-radius: 2px;
+}
+
+/* Hamburger Animation */
+.hamburger.active {
+    background: var(--bg-light);
+}
+
+.hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(6px, 6px);
+    background: var(--primary-color);
+}
+
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(6px, -6px);
+    background: var(--primary-color);
+}
+
+/* Body padding for fixed navbar */
+body {
+    padding-top: 90px;
+    font-family: var(--font-main);
+}
